@@ -19,3 +19,19 @@ Java React Es19 og Typescript kodet dokumentasjon side for kode vær data og tes
 - layouts
 - maler
 - api og ikoner 
+
+
+prompter 
+
+‘‘‘
+
+bygge vær maler app med api dokumenter 
+
+lag maler med webhook og vær riktige ikoner
+i glassmorphic vær mal design 
+
+lage webhooks for hele Norge for norsk vær data og metrologi
+maler og søke motor modal vær data info webhooks
+
+
+‘‘‘
