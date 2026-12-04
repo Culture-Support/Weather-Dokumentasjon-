@@ -62,3 +62,22 @@ i Norge og mal for
 
 ```
 
+------
+-----
+
+
+------
+
+A webhook is an event-driven HTTP 
+callback that automatically pushes 
+real-time data (usually JSON) from a
+source application to a destination URL 
+when a specific event occurs. 
+Often called a "reverse API," it eliminates 
+the need for your app to repeatedly ask ("poll") another service for updates.
+
+
+
+-----
+------
+-----
