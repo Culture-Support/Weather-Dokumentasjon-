@@ -34,3 +34,15 @@ lage webhooks for hele Norge for norsk vær data og metrologi
 maler og søke motor modal vær data info webhooks
 
 ```
+
+
+
+```
+
+Hente vær dokumentasjon og mal for bygge webhooks for glassmorphic animerte vær meldinger og animert vær data med live icon riktig vær melding webhooks maler 
+
+Lage mobil og Android maler for grafisk vær maler og riktig målinger og lokasjon webhoocks maler
+Og modal søker alle norske kart steder i Norge og mal for værdata søke motor
+
+```
+
